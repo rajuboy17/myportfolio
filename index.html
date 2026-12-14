@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G. Raj Kumar | MCA Student & Developer</title>
+<meta name="description" content="Portfolio of G. Raj Kumar, MCA student from Madurai building web and AI-powered projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader"><div class="ring"></div><p>G. RAJ KUMAR</p></div>
+<canvas id="bg"></canvas>
+<div class="progress" id="progress"></div>
+
+<header id="nav">
+  <a href="#home" class="logo">Raj<span>.</span></a>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="burger" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Hello, I'm</p>
+    <h1>G. Raj <em>Kumar</em></h1>
+    <h2>I'm a <span id="typed"></span><i class="cursor">|</i></h2>
+    <p class="lead">MCA student crafting fast, intelligent web experiences with clean code and cinematic attention to detail.</p>
+    <div class="btns">
+      <a href="#projects" class="btn primary">View Projects</a>
+      <a href="#contact" class="btn ghost">Contact Me</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="halo"></div>
+    <img src="images/profile.jpg" alt="G. Raj Kumar">
+    <div class="chip c1">&lt;/&gt; Developer</div>
+    <div class="chip c2">AI &amp; Web</div>
+  </div>
+  <a href="#about" class="scroll">Scroll</a>
+</section>
+
+<section id="about" class="reveal">
+  <h3 class="title"><small>01</small>About Me</h3>
+  <div class="about-grid">
+    <p>I'm G. Raj Kumar, a Master of Computer Applications student at Sourashtra College, Madurai Kamaraj University. I enjoy turning ideas into working products, from full-stack web apps to AI-assisted systems that solve real-world problems.</p>
+    <div class="stats">
+      <div><b data-n="2">0</b><span>Featured Projects</span></div>
+      <div><b data-n="8">0</b><span>Technologies</span></div>
+      <div><b data-n="100">0</b><span>% Dedication</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h3 class="title"><small>02</small>Skills</h3>
+  <div class="skills">
+    <div class="skill" data-l="90"><span>HTML</span><div><i></i></div></div>
+    <div class="skill" data-l="88"><span>CSS</span><div><i></i></div></div>
+    <div class="skill" data-l="85"><span>JavaScript</span><div><i></i></div></div>
+    <div class="skill" data-l="80"><span>PHP</span><div><i></i></div></div>
+    <div class="skill" data-l="82"><span>Python</span><div><i></i></div></div>
+    <div class="skill" data-l="75"><span>Java</span><div><i></i></div></div>
+    <div class="skill" data-l="80"><span>MySQL</span><div><i></i></div></div>
+    <div class="skill" data-l="72"><span>React</span><div><i></i></div></div>
+  </div>
+</section>
+
+<section id="projects" class="reveal">
+  <h3 class="title"><small>03</small>Projects</h3>
+  <div class="cards two">
+    <article class="card tilt">
+      <span class="num">01</span>
+      <h4>Smart Lost and Found System with Real-Time AI-Based Item Matching</h4>
+      <p>A platform where users report lost or found items and AI matches them in real time using item details and descriptions, with instant alerts when a match is found.</p>
+      <div class="tags"><b>AI Matching</b><b>Real-Time</b><b>Web App</b></div>
+    </article>
+    <article class="card tilt">
+      <span class="num">02</span>
+      <h4>Face Wash Analysis</h4>
+      <p>A data analysis project that studies face wash products and their key attributes to uncover patterns and help users choose the right product.</p>
+      <div class="tags"><b>Data Analysis</b><b>Python</b><b>Insights</b></div>
+    </article>
+  </div>
+</section>
+
+<section id="education" class="reveal">
+  <h3 class="title"><small>04</small>Education</h3>
+  <div class="edu-list">
+    <div class="edu"><span class="yr">Pursuing</span>
+      <h4>Master of Computer Applications (MCA)</h4>
+      <p>Sourashtra College, Madurai Kamaraj University</p>
+      <p class="muted">Madurai, Tamil Nadu</p></div>
+    <div class="edu"><span class="yr">Completed</span>
+      <h4>Bachelor of Science (BSc) in Computer Science</h4>
+      <p>Undergraduate Degree</p></div>
+  </div>
+  </section>
+
+<section id="contact" class="reveal">
+  <h3 class="title"><small>05</small>Contact</h3>
+  <div class="contact">
+    <a href="mailto:rajuboy17092004@gmail.com"><span>Email</span>rajuboy17092004@gmail.com</a>
+    <a href="tel:+919940787319"><span>Phone</span>+91 99407 87319</a>
+    <a href="#"><span>Location</span>Madurai, Tamil Nadu</a>
+  </div>
+  <form id="form" class="form">
+    <input id="fn" placeholder="Your name" required>
+    <input id="fe" type="email" placeholder="Your email" required>
+    <textarea id="fm" rows="4" placeholder="Your message" required></textarea>
+    <button class="btn primary" type="submit">Send Message</button>
+  </form>
+  <div class="social">
+    <!-- Add your links below -->
+    <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+</section>
+
+<footer>&copy; <span id="yr"></span> G. Raj Kumar. All rights reserved.</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
